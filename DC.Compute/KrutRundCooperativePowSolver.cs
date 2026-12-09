@@ -6,7 +6,7 @@ using System.Text;
 
 namespace DC.Compute;
 
-public sealed class CooperativePowSolver : IPowSolver
+public sealed class KrutRundCooperativePowSolver : IPowSolver
 {
     public const int TaskCount = PowSolver.TaskCount;
     public const int MaximumDifficultyBits = PowSolver.MaximumDifficultyBits;

@@ -17,7 +17,7 @@ public partial class MainWindow : Window
     private readonly (string Name, IPowSolver Solver)[] _implementations =
     [
         ("Baseline", new PowSolver()),
-        ("Optimized cooperative", new CooperativePowSolver()),
+        ("Optimized cooperative", new KrutRundCooperativePowSolver()),
         // here you can add your solver
     ];
     private readonly TaskRow[] _rows = Enumerable.Range(0, TaskCount).Select(id => new TaskRow(id)).ToArray();
